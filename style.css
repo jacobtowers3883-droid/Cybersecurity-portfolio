@@ -241,4 +241,88 @@ footer p {
     }
 }
 
+/* Homepage Layout */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #111827;
+    border-radius: 15px;
+}
+
+.hero-image {
+    width: 340px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    text-align: left;
+    color: white;
+    font-size: 45px;
+    text-shadow: none;
+    margin: 10px 0;
+}
+
+.hero-text h2 {
+    font-size: 23px;
+    border: none;
+    padding: 0;
+}
+
+.hero-text p {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+}
+
+.subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #38bdf8;
+    color: #111827;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background: white;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+}
+
 
