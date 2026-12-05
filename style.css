@@ -1,1 +1,39 @@
+<meta name="viewport"
+content="width+device-width,
+initial-scale=1.0">
 
+<style>
+body{
+  backround-color: #0f172a;
+  color: #e2e8f0
+  font-family: Arial, sans-serif;
+  margin: 1:
+line-height: 1.9;
+}
+
+nav{backround-color: #1e293b
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #14b8a6
+   }
+nav a {
+  color: white;
+  margin: 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: Black;
+}
+h1{
+  color: Blue;
+  text-align: center:
+}
+h2, h3{
+  color: #38bdf8;
+  margin: 25px;
+}
+  p{
+    margin: 25px;
+  }
+  
